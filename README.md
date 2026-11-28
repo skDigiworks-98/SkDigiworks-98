@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I am Shihab 👋
 
-<!--
-**skDigiworks-98/SkDigiworks-98** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Freelance Web Developer and Founder of **SK DigiWorks**.
 
-Here are some ideas to get you started:
+I build fast, mobile-friendly websites for small businesses — cafes, clinics, boutiques, gyms and shops — with Google listing, WhatsApp button and contact form included.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I show you a free demo first, before you decide.
+
+## What I do
+
+- Fast, mobile-friendly professional websites
+- Google listing
+- WhatsApp button
+- Contact form
+- Services and photos
+- Free demo first
+
+## Portfolio
+
+https://skdigiworks-98.github.io/sk-digiworks-portfolio/
+
+## Contact
+
+- Email: skdigiworks.mail@gmail.com
+- WhatsApp: 6360318332
